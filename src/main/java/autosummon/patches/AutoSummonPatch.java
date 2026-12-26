@@ -23,7 +23,7 @@ import java.util.Timer;
 import java.util.TimerTask;
 
 /**
- * High-performance auto-summoning patch for Necesse 1.3.3.
+ * High-performance auto-summoning patch.
  * Executes on PlayerMob.clientTick with zero per-tick allocations, O(1) cached
  * mob classification, inverted minion indexing, adaptive backoff, and crash resilience.
  */
